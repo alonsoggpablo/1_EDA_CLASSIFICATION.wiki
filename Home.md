@@ -6,13 +6,13 @@
 
 Observar features que tienen correlación (positiva y negativa) con **salary**.
 
-# Matriz de correlación bank dataset:
+# Matriz de correlación bank dataset:
 
 <img width="971" alt="Captura de pantalla 2020-03-15 a las 16 47 07" src="https://user-images.githubusercontent.com/62184716/76704942-af69b480-66dc-11ea-8e85-63189d748535.png">
 
 Observar features que tienen correlación (positiva y negativa) con **deposit**.
 
-[Info sobre este dataset:](https://archive.ics.uci.edu/ml/datasets/bank+marketing)
+[Info sobre este dataset](https://archive.ics.uci.edu/ml/datasets/bank+marketing)
 
 # Selección de algoritmos de clasificación
 
